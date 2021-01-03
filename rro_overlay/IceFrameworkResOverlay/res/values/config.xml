@@ -11,4 +11,6 @@
     <bool name="config_swipe_up_gesture_setting_available">true</bool>
     <bool name="config_use16BitTaskSnapshotPixelFormat">true</bool>
     <bool name="config_zramWriteback">true</bool>
+    <bool name="config_proximityCheckOnWake">true</bool>
+    <bool name="config_proximityCheckOnWakeEnabledByDefault">true</bool>
 </resources>
