@@ -370,12 +370,8 @@ vendor/etc/init/vendor.mediatek.hardware.mms@1.6-service.rc
 vendor/etc/init/vendor.mediatek.hardware.pq@2.2-service.rc
 vendor/lib/egl/egl.cfg
 vendor/lib/egl/libEGL_mtk.so
-vendor/lib/egl/libGLES_meow.so
 vendor/lib/egl/libGLESv1_CM_mtk.so
 vendor/lib/egl/libGLESv2_mtk.so
-vendor/lib/egl/libMEOW_gift.so
-vendor/lib/egl/libMEOW_qt.so
-vendor/lib/egl/libMEOW_trace.so
 vendor/lib/hw/gralloc.rogue.so
 vendor/lib/hw/hwcomposer.mt6761.so
 vendor/lib/hw/memtrack.default.so
