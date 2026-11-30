@@ -43,3 +43,5 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="missi-user 12 SP1A.210812.016 V13.0.18.0.SGMEUXM release-keys"
 
 BUILD_FINGERPRINT := "Redmi/ice_global/ice:12/SP1A.210812.016/V13.0.18.0.SGMEUXM:user/release-keys"
+
+-include vendor/lineage-priv/keys/keys.mk
