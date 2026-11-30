@@ -59,6 +59,14 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "init.usb-gadget-aidl-override",
+    src: "init.usb-gadget-aidl-override.rc",
+    filename: "zz-usb-gadget-aidl-override.rc",
+    sub_dir: "init",
+    vendor: true,
+}
+
+prebuilt_etc {
     name: "init.project.rc",
     src: "init.project.rc",
     sub_dir: "init/hw",

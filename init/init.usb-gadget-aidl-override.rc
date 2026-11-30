@@ -1,0 +1,7 @@
+service vendor.usb-gadget-hal /vendor/bin/hw/android.hardware.usb.gadget-service.mediatek
+    interface aidl android.hardware.usb.gadget.IUsbGadget/default
+    class hal
+    user system
+    group system shell mtp
+    disabled
+    override
