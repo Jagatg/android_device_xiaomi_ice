@@ -10,7 +10,7 @@ LOCAL_PATH := device/xiaomi/ice
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/mediatek \
-    hardware/mediatek/utils/libmtkperf_client
+    hardware/mediatek/libmtkperf_client
 
 # Setup dalvik vm configs
 $(call inherit-product, frameworks/native/build/phone-xhdpi-2048-dalvik-heap.mk)
@@ -207,9 +207,10 @@ PRODUCT_PACKAGES += \
 
 # MTK perf
 PRODUCT_PACKAGES += \
-    libmtkperf_client_vendor \
+    libperfctl_vendor \
     libpowerhalwrap_vendor \
-    libperfctl_vendor
+    libmtkperf_client_vendor \
+    libmtkperf_client
 
 # RRO
 PRODUCT_PACKAGES += \
