@@ -658,11 +658,6 @@ vendor/lib/hw/sensors.mt6761.so
 vendor/lib/libksensor.so
 vendor/lib/sensors.camera.light.so
 
-# USB
-vendor/bin/hw/android.hardware.usb@1.2-service-mediatekv2
-vendor/etc/init/android.hardware.usb@1.2-service-mediatekv2.rc
-vendor/etc/vintf/manifest/android.hardware.usb@1.2-service-mediatekv2.xml
-
 # Vibrator
 vendor/lib/hw/vibrator.mt6761.so
 

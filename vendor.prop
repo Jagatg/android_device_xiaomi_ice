@@ -178,6 +178,11 @@ ro.vendor.mtk_single_bin_modem_support=1
 ro.vendor.mtk_wappush_support=1
 ro.vendor.mtk_widevine_drm_l3_support=1
 ro.vendor.mtk_world_phone_policy=0
+
+# USB
+vendor.usb.controller=musb-hdrc
+vendor.usb.pid=0xff08
+vendor.usb.vid=0x2717
 ro.vendor.num_md_protocol=2
 ro.vendor.pq.mtk_aal_support=0
 ro.vendor.pq.mtk_ai_scence_pq_support=0
