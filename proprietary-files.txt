@@ -563,9 +563,6 @@ vendor/lib/wechat.beanpod.so
 system_ext/lib/vendor.mediatek.hardware.mtkpower@1.0.so
 system_ext/lib/vendor.mediatek.hardware.mtkpower@1.1.so
 system_ext/lib/vendor.mediatek.hardware.mtkpower@1.2.so
-vendor/bin/hw/vendor.mediatek.hardware.mtkpower@1.0-service
-vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-init.rc
-vendor/etc/init/vendor.mediatek.hardware.mtkpower@1.0-service.rc
 vendor/lib/hw/vendor.mediatek.hardware.mtkpower@1.2-impl.so
 vendor/lib/libpower_timer.so
 vendor/lib/vendor.mediatek.hardware.mtkpower@1.0.so
@@ -803,9 +800,6 @@ vendor/etc/factory.ini
 vendor/etc/fstb.cfg
 vendor/etc/mtk_platform_codecs_config.xml
 vendor/etc/partition_permission.sh
-vendor/etc/power_app_cfg.xml
-vendor/etc/powercontable.xml
-vendor/etc/powerscntbl.xml
 vendor/etc/public.libraries.txt
 vendor/etc/qc.xml
 vendor/etc/qc_Global.xml
@@ -936,7 +930,6 @@ vendor/lib/libmtktinyxml.so
 vendor/lib/libneuropilot_hal_utils.so
 vendor/lib/libnxp_extamp_intf.so
 vendor/lib/libpkm.so
-vendor/lib/libpowerhal.so
 vendor/lib/libpq_cust_base.so
 vendor/lib/libpqpconfig.so
 vendor/lib/librcs_interface.so
@@ -1062,9 +1055,6 @@ system_ext/lib/libfmjni.so
 priv-app/MtkGbaService/MtkGbaService.apk
 
 # Sensors
-
-# Power
-vendor/lib/android.hardware.power-service-mediatek.so
 
 # Camera
 vendor/lib/libcamera2ndk_vendor.so

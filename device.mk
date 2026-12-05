@@ -364,6 +364,7 @@ PRODUCT_PACKAGES += \
 
 # Power
 PRODUCT_PACKAGES += \
+    android.hardware.power-service.example \
     android.hardware.power-V2-ndk_platform.vendor \
     android.hardware.power-V2-ndk.vendor \
     android.hardware.power@1.0.vendor \
@@ -478,9 +479,6 @@ PRODUCT_PACKAGES += \
     libavservices_minijail_vendor \
     libmemunreachable.vendor \
     libpcap.vendor \
-
-PRODUCT_PACKAGES += \
-    android.hardware.power-service-mediatek
 
 PRODUCT_COPY_FILES += \
     out/target/product/ice/system/lib/android.hardware.power-V2-ndk.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.power-V2-ndk.so
