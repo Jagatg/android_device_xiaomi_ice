@@ -2,3 +2,4 @@
 /data/per_boot(/.*)? u:object_r:per_boot_file:s0
 
 /(vendor|system/vendor)/bin/hw/android\.hardware\.bluetooth-service\.mediatek u:object_r:mtk_hal_bluetooth_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.dumpstate@1\.1-service\.xiaomi u:object_r:hal_dumpstate_xiaomi_exec:s0

@@ -1,0 +1,5 @@
+type hal_dumpstate_xiaomi, domain;
+type hal_dumpstate_xiaomi_exec, exec_type, vendor_file_type, file_type;
+
+init_daemon_domain(hal_dumpstate_xiaomi)
+hal_server_domain(hal_dumpstate_xiaomi, hal_dumpstate)
