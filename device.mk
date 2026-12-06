@@ -183,6 +183,11 @@ PRODUCT_PACKAGES += \
     init_connectivity.rc \
     ueventd.mt6761.rc
 
+# Charger
+PRODUCT_PACKAGES += \
+    charger \
+    charger_res_images
+
 PRODUCT_PROPERTY_OVERRIDES += fw.max_users=1
 
 PRODUCT_COPY_FILES += \
