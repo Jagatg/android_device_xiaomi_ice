@@ -1,2 +1,4 @@
 type per_boot_file, file_type, data_file_type, core_data_file_type;
 type vendor_sysfs_audio, fs_type, sysfs_type;
+type ice_sysfs_dvfsrc_ddr_opp, fs_type, sysfs_type;
+type ice_sysfs_ged_gpu_boost, fs_type, sysfs_type;

@@ -9,3 +9,7 @@ genfscon sysfs /devices/platform/11007000.i2c0/i2c-0/0-0058 u:object_r:vendor_sy
 genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:mt6358-pmic/mt6358-rtc/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:mt6358-pmic/mt635x-auxadc/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/10238000.gce/wakeup u:object_r:sysfs_wakeup:s0
+
+# Power HAL performance nodes
+genfscon sysfs /kernel/ged/hal/custom_boost_gpu_freq u:object_r:ice_sysfs_ged_gpu_boost:s0
+genfscon sysfs /devices/platform/10012000.dvfsrc/10012000.dvfsrc:dvfsrc-debug/dvfsrc_req_ddr_opp u:object_r:ice_sysfs_dvfsrc_ddr_opp:s0

@@ -1,0 +1,5 @@
+allow hal_power_default sysfs_ged:dir search;
+allow hal_power_default sysfs_dvfsrc_dbg:dir search;
+
+allow hal_power_default ice_sysfs_ged_gpu_boost:file { getattr open write };
+allow hal_power_default ice_sysfs_dvfsrc_ddr_opp:file { getattr open write };

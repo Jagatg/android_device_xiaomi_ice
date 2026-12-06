@@ -57,7 +57,8 @@
         "2"
       ],
       "DefaultIndex": 2,
-      "ResetOnInit": true
+      "ResetOnInit": true,
+      "WriteOnly": true
     },
     {
       "Name": "DdrOppRequest",
