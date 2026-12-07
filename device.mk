@@ -234,6 +234,12 @@ PRODUCT_PACKAGES += \
     CarrierConfigOverlayIce \
     IceFrameworkOverlay \
     IceSystemUIOverlay \
+    IceSettingsProviderOverlay \
+    IceWifiOverlay \
+    IceLineageResOverlay \
+    IceSettingsOverlay \
+    IceApertureOverlay \
+    IceDialerCallRecordOverlay \
     DialerOverlayIce \
     IceFrameworkResOverlay \
     IceFrameworkResOverlayExt \
