@@ -618,4 +618,8 @@
     <boolean name="editable_wfc_mode_bool" value="false"/>
     <boolean name="carrier_default_wfc_ims_enabled_bool" value="true"/>
   </carrier_config>
+  <carrier_config>
+    <!-- Show LTE+ icon when available. -->
+    <boolean name="hide_lte_plus_data_icon_bool" value="false"/>
+  </carrier_config>
 </carrier_config_list>
