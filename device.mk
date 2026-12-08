@@ -131,9 +131,6 @@ PRODUCT_PACKAGES += \
     libmtk_bsg.recovery \
     libmtk_bsg
 
-# libInit
-$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_xiaomi_ice)
-
 # Fastbootd
 PRODUCT_PACKAGES += \
     android.hardware.fastboot@1.1-impl.custom \
