@@ -1,4 +1,0 @@
-runtime_resource_overlay {
-    name: "IceApertureOverlay",
-    product_specific: true,
-}

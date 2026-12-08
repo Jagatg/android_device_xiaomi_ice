@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <integer name="config_showTemperatureWarning">1</integer>
     <integer name="config_showUsbPortAlarm">1</integer>
 
@@ -13,4 +14,5 @@
 
     <!-- Enable vibration on SystemUI icon animations. -->
     <bool name="config_vibrateOnIconAnimation">true</bool>
+
 </resources>
