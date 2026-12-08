@@ -186,6 +186,14 @@ PRODUCT_PACKAGES += \
     charger \
     charger_res_images
 
+# Device properties
+PRODUCT_COPY_FILES += \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sku/odm,$(TARGET_COPY_OUT_ODM)/etc/properties) \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sku/product,$(TARGET_COPY_OUT_PRODUCT)/etc/properties) \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sku/system,$(TARGET_COPY_OUT_SYSTEM)/etc/properties) \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sku/system_ext,$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/properties) \
+    $(call find-copy-subdir-files,*,$(LOCAL_PATH)/configs/sku/vendor,$(TARGET_COPY_OUT_VENDOR)/etc/properties)
+
 PRODUCT_PROPERTY_OVERRIDES += fw.max_users=1
 
 PRODUCT_COPY_FILES += \

@@ -1,0 +1,12 @@
+ro.build.product=snow
+ro.build.fingerprint=POCO/snow_p_global/snow:12/SP1A.210812.016/V13.0.5.0.SGMMIXM:user/release-keys
+ro.build.description=snow-user 12 SP1A.210812.016 V13.0.5.0.SGMMIXM release-keys
+
+ro.product.device=snow
+ro.product.marketname=POCO C50
+ro.product.model=220733SPH
+
+ro.product.system.device=snow
+ro.product.system.marketname=POCO C50
+ro.product.system.model=220733SPH
+ro.product.system.fingerprint=POCO/snow_p_global/snow:12/SP1A.210812.016/V13.0.5.0.SGMMIXM:user/release-keys

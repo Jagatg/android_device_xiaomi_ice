@@ -27,7 +27,7 @@ PRODUCT_SHIPPING_API_LEVEL := 31
 # Inherit from ice device
 $(call inherit-product, device/xiaomi/ice/device.mk)
 
-# Set Lineage specific identifier for Android Go enabled products
+ # Set Lineage specific identifier for Android Go enabled products
 PRODUCT_TYPE := go
 
 # Inherit mini common Lineage stuff
@@ -36,9 +36,8 @@ $(call inherit-product, vendor/lineage/config/common_mini_phone.mk)
 # Device identifiers
 PRODUCT_NAME := lineage_ice
 PRODUCT_DEVICE := ice
-PRODUCT_BRAND := Redmi
 PRODUCT_MANUFACTURER := Xiaomi
-PRODUCT_MODEL := 220733SH
+PRODUCT_BRAND := Redmi
 
 PRODUCT_SYSTEM_NAME := ice
 PRODUCT_SYSTEM_DEVICE := ice

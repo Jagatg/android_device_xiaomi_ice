@@ -1,0 +1,2 @@
+# Device specific properties
+import /vendor/odm/etc/properties/build_${ro.boot.product.vendor.sku}.prop

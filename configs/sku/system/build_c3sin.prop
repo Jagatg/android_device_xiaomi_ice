@@ -1,0 +1,12 @@
+ro.build.product=ice
+ro.build.fingerprint=Redmi/ice_global/ice:12/SP1A.210812.016/V13.0.5.0.SGMMIXM:user/release-keys
+ro.build.description=ice-user 12 SP1A.210812.016 V13.0.5.0.SGMMIXM release-keys
+
+ro.product.device=ice
+ro.product.marketname=Redmi A1
+ro.product.model=220733SI
+
+ro.product.system.device=ice
+ro.product.system.marketname=Redmi A1
+ro.product.system.model=220733SI
+ro.product.system.fingerprint=Redmi/ice_global/ice:12/SP1A.210812.016/V13.0.5.0.SGMMIXM:user/release-keys

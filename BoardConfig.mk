@@ -126,7 +126,13 @@ BOARD_XIAOMI_DYNAMIC_PARTITIONS_SIZE := 3755999232
 
 TARGET_COPY_OUT_PRODUCT := product
 TARGET_COPY_OUT_VENDOR := vendor
+TARGET_COPY_OUT_ODM := vendor/odm
 TARGET_COPY_OUT_SYSTEM_EXT := system_ext
+
+# Device-specific partition properties
+TARGET_ODM_PROP += $(DEVICE_PATH)/configs/sku/odm.prop
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/sku/product.prop
+TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/configs/sku/system_ext.prop
 
 # Ril
 ENABLE_VENDOR_RIL_SERVICE := true
