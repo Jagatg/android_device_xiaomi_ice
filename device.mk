@@ -83,9 +83,6 @@ PRODUCT_PACKAGES += \
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,system/ca-certificates/files/,$(TARGET_COPY_OUT_VENDOR)/etc/security/cacerts)
 
-PRODUCT_PACKAGES += \
-    init.recovery.mt6761.rc
-
 PRODUCT_COPY_FILES += \
     vendor/xiaomi/ice/proprietary/vendor/firmware/focaltech_ts_fw_helitai.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/focaltech_ts_fw_helitai.bin \
     vendor/xiaomi/ice/proprietary/vendor/firmware/novatek_ts_truly_fw.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/novatek_ts_truly_fw.bin \
@@ -176,10 +173,10 @@ PRODUCT_PACKAGES += \
     init.project.rc \
     init.sensor_1_0.rc \
     init.zram.rc \
-    init_connectivity.rc \
     init.insmod.sh \
     init_connectivity.rc \
-    ueventd.mt6761.rc
+    ueventd.mt6761.rc \
+    init.recovery.usb.rc
 
 # Charger
 PRODUCT_PACKAGES += \
