@@ -746,7 +746,6 @@ vendor/lib/lib_iir.so
 vendor/lib/lib_speech_enh.so
 vendor/lib/libaal_cust.so
 vendor/lib/libacdk.so
-vendor/lib/libapmonitor_vendor.so
 vendor/lib/libapu_mdw.so
 vendor/lib/libapusys.so
 vendor/lib/libapusys_edma.so
@@ -857,11 +856,9 @@ vendor/lib/sams_s5k5e9_i_tuning.so
 vendor/lib/sams_s5k5e9_iii_tuning.so
 vendor/lib/sc_sc500cs_ii_tuning.so
 vendor/lib/sc_sc800cs_ii_tuning.so
-vendor/lib/vendor.mediatek.hardware.apmonitor@2.0.so
 vendor/lib/vendor.mediatek.hardware.camera.ccap@1.0.so
 vendor/lib/vendor.mediatek.hardware.lbs@1.0.so
 vendor/lib/vendor.mediatek.hardware.log@1.0.so
-vendor/lib/vendor.mediatek.hardware.mdmonitor@1.0.so
 vendor/lib/vendor.mediatek.hardware.netdagent@1.0.so
 vendor/lib/vendor.silead.hardware.fingerprintext@1.0.so
 vendor/lib/vendor.xiaomi.hardware.misys@1.0.so

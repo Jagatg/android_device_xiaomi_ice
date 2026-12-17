@@ -150,14 +150,6 @@
         </interface>
     </hal>
     <hal format="hidl" optional="false">
-        <name>vendor.mediatek.hardware.apmonitor</name>
-        <version>2.0</version>
-        <interface>
-            <name>IApmService</name>
-            <instance>apm_hidl_service</instance>
-        </interface>
-    </hal>
-    <hal format="hidl" optional="false">
         <name>vendor.mediatek.hardware.bluetooth.audio</name>
         <version>2.2</version>
         <interface>
@@ -207,14 +199,6 @@
             <instance>LoggerHidlServer</instance>
             <instance>MobileLogHidlServer</instance>
             <instance>ModemLogHidlServer</instance>
-        </interface>
-    </hal>
-    <hal format="hidl" optional="false">
-        <name>vendor.mediatek.hardware.mdmonitor</name>
-        <version>1.0</version>
-        <interface>
-            <name>IMDMonitorService</name>
-            <instance>default</instance>
         </interface>
     </hal>
     <hal format="hidl" optional="false">
