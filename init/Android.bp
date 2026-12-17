@@ -79,14 +79,6 @@ prebuilt_etc {
     vendor: true,
 }
 
-
-prebuilt_etc {
-    name: "init.target.rc",
-    src: "init.target.rc",
-    sub_dir: "init",
-    system_ext_specific: true,
-}
-
 sh_binary {
     name: "init.insmod.sh",
     src: "init.insmod.sh",
