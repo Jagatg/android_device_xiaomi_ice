@@ -164,11 +164,6 @@ on post-fs-data
     chown root system /mnt/vendor/cct
     chmod 0771 /mnt/vendor/cct
 
-    # create flash folder
-    mkdir /data/vendor/flash
-    chown root system /data/vendor/flash
-    chmod 0771 /data/vendor/flash
-
     # create NDD mount point
     mkdir /data/vendor/camera_dump
     chown root system /data/vendor/camera_dump
@@ -442,9 +437,6 @@ on post-fs-data
     # SMI
     chmod 0660 /dev/MTK_SMI
     chown media media /dev/MTK_SMI
-
-    # Thermal
-    mkdir /data/vendor/.tp/ 0775 system system
 
 on early-boot
     verity_update_state
