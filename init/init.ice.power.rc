@@ -3,7 +3,7 @@ on early-init
     write /proc/perfmgr/boost_ctrl/cpu_ctrl/boot_freq "0 0"
     write /sys/devices/platform/10012000.dvfsrc/helio-dvfsrc/dvfsrc_req_ddr_opp 0
     write /sys/devices/system/cpu/cpufreq/schedutil/up_rate_limit_us 500
-    write /sys/devices/system/cpu/cpufreq/schedutil/down_rate_limit_us 20000
+    write /sys/devices/system/cpu/cpufreq/schedutil/down_rate_limit_us 1000
 
 on init
     write /proc/blocktag/blockio 2
