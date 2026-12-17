@@ -625,7 +625,6 @@ vendor/lib/libcustom_nvram.so
 # Miscellaneous
 vendor/bin/hw/merged_hal_service
 vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
-vendor/bin/atci_service
 vendor/bin/netdagent
 vendor/bin/nv_routing
 vendor/bin/pvrhwperfd
@@ -648,8 +647,6 @@ vendor/etc/.tp/.thermal_policy_18
 vendor/etc/.tp/.thermal_policy_19
 vendor/etc/.tp/thermal.conf
 vendor/etc/.tp/thermal.off.conf
-vendor/etc/init/atci_service.rc
-vendor/etc/init/atcid.rc
 vendor/etc/init/init.bt_drv.rc
 vendor/etc/init/init.connfem.rc
 vendor/etc/init/init.fmradio_drv.rc
@@ -861,7 +858,6 @@ vendor/lib/sams_s5k5e9_iii_tuning.so
 vendor/lib/sc_sc500cs_ii_tuning.so
 vendor/lib/sc_sc800cs_ii_tuning.so
 vendor/lib/vendor.mediatek.hardware.apmonitor@2.0.so
-vendor/lib/vendor.mediatek.hardware.atci@1.0.so
 vendor/lib/vendor.mediatek.hardware.camera.ccap@1.0.so
 vendor/lib/vendor.mediatek.hardware.lbs@1.0.so
 vendor/lib/vendor.mediatek.hardware.log@1.0.so
