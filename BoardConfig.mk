@@ -143,6 +143,7 @@ BOARD_PRODUCTIMAGE_EROFS_COMPRESS_HINTS := $(DEVICE_PATH)/configs/erofs_compress
 
 # Device-specific partition properties
 TARGET_ODM_PROP += $(DEVICE_PATH)/configs/sku/odm.prop
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/sku/product.prop
 TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/configs/sku/system_ext.prop
 
