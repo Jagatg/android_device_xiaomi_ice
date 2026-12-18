@@ -4,8 +4,6 @@
 #
 
 DEVICE_PATH := device/xiaomi/ice
-SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
-BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
 # build-hacks
 BUILD_BROKEN_DUP_RULES := true
@@ -165,9 +163,11 @@ BOARD_SYSTEM_EXTIMAGE_EROFS_COMPRESS_HINTS := $(DEVICE_PATH)/configs/erofs_compr
 BOARD_VENDORIMAGE_EROFS_COMPRESS_HINTS := $(DEVICE_PATH)/configs/erofs_compress_hints.txt
 BOARD_PRODUCTIMAGE_EROFS_COMPRESS_HINTS := $(DEVICE_PATH)/configs/erofs_compress_hints.txt
 
-# Device-specific partition properties
+# Properties
 TARGET_ODM_PROP += $(DEVICE_PATH)/configs/sku/odm.prop
-TARGET_PRODUCT_PROP += $(DEVICE_PATH)/product.prop
+TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/prop/product.prop
+TARGET_SYSTEM_PROP += $(DEVICE_PATH)/configs/prop/system.prop
+TARGET_VENDOR_PROP += $(DEVICE_PATH)/configs/prop/vendor.prop
 TARGET_PRODUCT_PROP += $(DEVICE_PATH)/configs/sku/product.prop
 TARGET_SYSTEM_EXT_PROP += $(DEVICE_PATH)/configs/sku/system_ext.prop
 
@@ -250,8 +250,10 @@ WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{P2P}, 1}}
 WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{NAN}, 1}}
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
+# Sepolicy
+BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
+include device/mediatek/sepolicy_vndr/SEPolicy.mk
+
 # Inherit from the proprietary version
 include vendor/xiaomi/ice/BoardConfigVendor.mk
-
-# Sepolicy
-include device/mediatek/sepolicy_vndr/SEPolicy.mk
