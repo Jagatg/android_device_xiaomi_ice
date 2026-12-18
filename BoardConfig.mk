@@ -59,33 +59,58 @@ TARGET_USES_VULKAN := false
 TARGET_USES_ION := true
 
 # Kernel
-BOARD_BOOTIMG_HEADER_VERSION := 2
-BOARD_KERNEL_CMDLINE := bootopt=64S3,32S1,32S1
-BOARD_KERNEL_CMDLINE += androidboot.serialconsole=0
-BOARD_KERNEL_CMDLINE += quiet loglevel=3
-BOARD_KERNEL_CMDLINE += kasan=off
-BOARD_KERNEL_CMDLINE += androidboot.init_fatal_reboot_target=recovery
+BOARD_KERNEL_CMDLINE := \
+    androidboot.init_fatal_reboot_target=recovery \
+    androidboot.serialconsole=0 \
+    bootopt=64S3,32S1,32S1 \
+    quiet \
+    loglevel=3 \
+    kasan=off
+
 BOARD_KERNEL_BASE := 0x40000000
 BOARD_KERNEL_PAGESIZE := 2048
+BOARD_KERNEL_OFFSET := 0x00008000
 BOARD_KERNEL_TAGS_OFFSET := 0x07880000
 BOARD_RAMDISK_OFFSET := 0x11b00000
+BOARD_DTB_OFFSET := 0x07880000
+
+TARGET_KERNEL_DTB := mt6761.dtb
+TARGET_KERNEL_DTBO := dtbo.img
+
+TARGET_NEEDS_DTBOIMAGE := true
+BOARD_KERNEL_SEPARATED_DTBO := false
+
+BOARD_INCLUDE_DTB_IN_BOOTIMG := true
+BOARD_BOOTIMG_HEADER_VERSION := 2
+BOARD_RAMDISK_USE_LZ4 := true
+
+BOARD_MKBOOTIMG_ARGS := \
+    --base $(BOARD_KERNEL_BASE) \
+    --kernel_offset $(BOARD_KERNEL_OFFSET) \
+    --ramdisk_offset $(BOARD_RAMDISK_OFFSET) \
+    --tags_offset $(BOARD_KERNEL_TAGS_OFFSET) \
+    --dtb_offset $(BOARD_DTB_OFFSET) \
+    --pagesize $(BOARD_KERNEL_PAGESIZE) \
+    --header_version $(BOARD_BOOTIMG_HEADER_VERSION) \
+    --board ""
+
 BOARD_KERNEL_IMAGE_NAME := zImage
-
-TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilts/kernel
-TARGET_PREBUILT_DTB := $(DEVICE_PATH)/prebuilts/dtb.img
-BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilts/dtbo.img
-
-BOARD_MKBOOTIMG_ARGS := --ramdisk_offset $(BOARD_RAMDISK_OFFSET)
-BOARD_MKBOOTIMG_ARGS += --tags_offset $(BOARD_KERNEL_TAGS_OFFSET)
-BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOTIMG_HEADER_VERSION)
-BOARD_MKBOOTIMG_ARGS += --dtb $(TARGET_PREBUILT_DTB)
-
-# To make the build system more happy
-TARGET_KERNEL_SOURCE := kernel/xiaomi/ice
-TARGET_KERNEL_CONFIG := ice_defconfig
-TARGET_FORCE_PREBUILT_KERNEL := true
 TARGET_KERNEL_ARCH := arm
 TARGET_KERNEL_HEADER_ARCH := arm
+TARGET_KERNEL_CONFIG := ice_defconfig
+TARGET_KERNEL_CLANG_COMPILE := true
+TARGET_KERNEL_CLANG_VERSION := 6443078
+TARGET_KERNEL_CLANG_PATH := $(abspath prebuilts/clang/host/linux-x86/clang-$(TARGET_KERNEL_CLANG_VERSION))
+TARGET_KERNEL_LLVM_BINUTILS := true
+TARGET_KERNEL_CROSS_COMPILE_PREFIX := arm-linux-androideabi-
+KERNEL_CLANG_TRIPLE := CLANG_TRIPLE=arm-linux-gnueabi-
+TARGET_KERNEL_ADDITIONAL_FLAGS := LLVM_IAS=0
+
+BOARD_VENDOR_KERNEL_MODULES := \
+    $(wildcard $(DEVICE_PATH)/prebuilts/modules/*.ko)
+
+BOARD_VENDOR_KERNEL_MODULES_LOAD := \
+    $(basename $(notdir $(shell cat $(DEVICE_PATH)/prebuilts/modules/modules.load)))
 
 # Platform
 TARGET_BOARD_PLATFORM := mt6761
