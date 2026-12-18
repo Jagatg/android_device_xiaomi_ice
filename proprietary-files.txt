@@ -828,9 +828,6 @@ vendor/lib/libspeechparser_vendor.so
 vendor/lib/libthermalalgo.so
 vendor/lib/libthha.so
 vendor/lib/libtqvalidate.so
-vendor/lib/libtranslator_mapi_v3.0.so
-vendor/lib/libtranslator_mdmi_v2.8.2.so
-vendor/lib/libtranslator_utils.so;DISABLE_DEPS
 vendor/lib/libtrm.so
 vendor/lib/libufwriter.so
 vendor/lib/libutinterface_custom_md.so
