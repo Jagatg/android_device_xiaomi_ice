@@ -35,36 +35,3 @@ install_symlink {
     installed_location: "lib64/libwifi-hal-wrapper.so",
     symlink_target: "/vendor/lib/libwifi-hal-wrapper.so",
 }
-
-cc_prebuilt_library_shared {
-    name: "libstagefright_foundation-v31",
-    vendor: true,
-    compile_multilib: "32",
-    srcs: ["prebuilts/lib/libstagefright_foundation-v31.so"],
-    check_elf_files: false,
-    strip: {
-        none: true,
-    },
-}
-
-cc_prebuilt_library_shared {
-    name: "libhidlbase-v34",
-    vendor: true,
-    compile_multilib: "32",
-    srcs: ["prebuilts/lib/libhidlbase-v34.so"],
-    check_elf_files: false,
-    strip: {
-        none: true,
-    },
-}
-
-cc_prebuilt_library_shared {
-    name: "libutils-v31",
-    vendor: true,
-    compile_multilib: "32",
-    srcs: ["prebuilts/lib/libutils-v31.so"],
-    check_elf_files: false,
-    strip: {
-        none: true,
-    },
-}
